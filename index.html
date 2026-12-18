@@ -11,7 +11,7 @@ sitemap:
 <div id='outer'>
 
 
-<div id='leftpane'>
+<div id='intro'>
   <h1 style='margin-bottom:0.5em;'>Prof Dominic Orchard</h1>
       My research is at the intersection of <strong>types</strong>, <strong>semantics</strong>,
   and <strong>logic</strong>, with a focus on <strong>programming languages</strong> and <strong>verification</strong>. I also work closely with domain experts
@@ -59,18 +59,12 @@ sitemap:
     </ul>
     I also lead the <a href="https://research-software-kent.github.io/"><img style="height:1.5em;" src="https://research-software-kent.github.io/assets/images/logo.png"> Research Software Community of Practice</a> at the University of Kent.
     <!-- -->
+</div>
 
-    <table class='people'>
-      <tr>
-        <td>
-          <h4>PhD Students</h4>
-        </td>
-        <td>
-          <h4>Postdocs / RAs</h4>
-        </td>
-      </tr>
-      <tr>
-        <td>
+<div id='rest'>
+    <div class='people'>
+      <div>
+    <h4>PhD Students</h4>
     <ul>
       <li><a href="https://github.com/buggymcbugfix/not-not-a-blog#blog">Vilem Liepelt</a></li>
       <li><a>Paulo Torrens</a></li>
@@ -78,18 +72,17 @@ sitemap:
       <li><a href="https://victoriavollmer.github.io/">Tori Vollmer</a></li>
     <li><a>Alex Coleman</a> (second supervisor)</li>
     </ul>
-    </td>
-    <td>
-
+      </div>
+      <div>
+    <h4>Postdocs / RAs</h4>
     <ul>
       <li><a href="https://dynamicaspects.org/research/">Roly Perera</a></li>
         <li><a href="https://chinmayipr.github.io/">Chinmayi Baramashetru</a></li>
         <li><a href="https://www.n-huber.eu/">Nikolaus Huber</a></li>
         <li>Aditi Singh Roy</li>
     </ul>
-
-    </td></tr>
-    </table>
+      </div>
+    </div>
 
     <h3>Recent Blog Posts</h3>
     
@@ -189,33 +182,41 @@ sitemap:
 </div>
 
 <div id='rightpane'>
-  <img src="images/face2.jpg" style='width:15vw' alt="Dominic Orchard's photo">
-  <br /><br />
-  <img src="images/kent-thumb.png" alt="University of Kent logo"
-  style="width:9vw;margin:auto" /><br /><br />
-  <img src="images/cam-thumb.jpeg" alt="University of Cambridge logo" style="width:14vw;margin:auto" />
-  <!--<br /><br />
-  <img src="images/queens-thumb.png" alt="Queens' College Cambridge logo" style="width:25px;margin:auto" /> -->
-  <br /><br />
+  <div id='portrait'>
+    <img class='face' src="images/face2.jpg" alt="Dominic Orchard's photo">
+    <div class='logos'>
+      <img class='kent' src="images/kent-thumb.png" alt="University of Kent logo" />
+      <img class='cam' src="images/cam-thumb.jpeg" alt="University of Cambridge logo" />
+    </div>
+  </div>
   <div id='links-out'>
-    <strong>E-mail: </strong><br />
-    <a href="mailto:d.a.orchard@kent.ac.uk">d.a.orchard@kent.<!-- -->ac.uk</a><br />
-    <a href="mailto:dominic.orchard@cl.cam.ac.uk">dominic.orchard@cl.cam<!-- -->.ac.uk</a><br /><br />
-      <strong>Office(s):</strong><br/>Room 212, <a href="https://goo.gl/maps/XXn2ZgMT1tWDsMrC8">Kennedy Building</a>, University of Kent, Canterbury, UK<br /><br />
-      <a href="https://www.cl.cam.ac.uk/research/dtg/openroommap/static/?h=FS05">FS05</a>, <a href="https://www.google.com/maps/place/William+Gates+Building,+15+JJ+Thomson+Ave,+Cambridge+CB3+0FD/@52.2109006,0.0916506,17z/data=!3m1!4b1!4m5!3m4!1s0x47d8774a3fdc414b:0xe98fb897497ce850!8m2!3d52.2109006!4d0.0916506?hl=en">William Gates Building</a>, University of Cambridge, Cambridge, UK<br /><br />
-      B6, <a href="https://www.queens.cam.ac.uk/">Queens' College</a>,<br />Cambridge, UK<br /><br />
-      <strong>Find me on: </strong><br />
-    <span><a href="http://github.com/dorchard"><img src="images/github-thumb.png" />GitHub</a></span><br />
-    <span><a href="https://dblp.org/pid/12/7603.html"><img src="images/dblp-thumb.png"/>DBLP</a></span><br />
-    <span><a href="https://www.linkedin.com/in/dominic-orchard-02765028b/"><img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original">LinkedIn</a></span><br />
-    <span><a href="https://bsky.app/profile/dorchard.bsky.social"><img src="images/bluesky-thumb.png"/>Bluesky</a></span><br />
-    <span><a href="http://twitter.com/dorchard"><img src="images/twitter-thumb.png"/>Twitter</a></span><br />
-    <span><a href="https://types.pl/@dorchard"><img src="images/mastodon-thumb.png">Mastodon</a></span><br />
-    <span><a href="https://dorchard.blog"><img src="images/wordpress-thumb.png"/>Blog</a></span><br />
-    <span><a href="https://www.kent.ac.uk/computing/people/3074/orchard-dominic"><img src="images/kent-thumb.png" />University of Kent</a></span><br />
-    <span><a href="https://www.cst.cam.ac.uk/people/dao29"><img src="images/camb-icon.png" />University of Cambridge</a></span><br />
-    <span><a href="https://scholar.google.com/citations?user=vEsF_IwAAAAJ&hl=en&oi=ao"><img src="images/google-scholar-thumb.png"/>Google Scholar</a></span><br />
-    <span><a href="https://orcid.org/0000-0002-7058-7842"><img src="images/orcid-thumb.png" />ORCID</a></span><br />
+    <div class='contact'>
+      <strong>E-mail</strong><br />
+      <a href="mailto:d.a.orchard@kent.ac.uk">d.a.orchard@kent.<!-- -->ac.uk</a><br />
+      <a href="mailto:dominic.orchard@cl.cam.ac.uk">dominic.orchard@cl.cam<!-- -->.ac.uk</a>
+    </div>
+    <div class='contact'>
+      <strong>Office(s)</strong>
+      <p>Room 212, <a href="https://goo.gl/maps/XXn2ZgMT1tWDsMrC8">Kennedy Building</a>, University of Kent, Canterbury, UK</p>
+      <p><a href="https://www.cl.cam.ac.uk/research/dtg/openroommap/static/?h=FS05">FS05</a>, <a href="https://www.google.com/maps/place/William+Gates+Building,+15+JJ+Thomson+Ave,+Cambridge+CB3+0FD/@52.2109006,0.0916506,17z/data=!3m1!4b1!4m5!3m4!1s0x47d8774a3fdc414b:0xe98fb897497ce850!8m2!3d52.2109006!4d0.0916506?hl=en">William Gates Building</a>, University of Cambridge, Cambridge, UK</p>
+      <p>B6, <a href="https://www.queens.cam.ac.uk/">Queens' College</a>, Cambridge, UK</p>
+    </div>
+    <div class='contact'>
+      <strong>Find me on</strong>
+      <ul class='find-me'>
+        <li><a href="https://github.com/dorchard"><img src="images/github-thumb.png" alt="" />GitHub</a></li>
+        <li><a href="https://dblp.org/pid/12/7603.html"><img src="images/dblp-thumb.png" alt="" />DBLP</a></li>
+        <li><a href="https://www.linkedin.com/in/dominic-orchard-02765028b/"><img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="" />LinkedIn</a></li>
+        <li><a href="https://bsky.app/profile/dorchard.bsky.social"><img src="images/bluesky-thumb.png" alt="" />Bluesky</a></li>
+        <li><a href="https://twitter.com/dorchard"><img src="images/twitter-thumb.png" alt="" />Twitter</a></li>
+        <li><a href="https://types.pl/@dorchard"><img src="images/mastodon-thumb.png" alt="" />Mastodon</a></li>
+        <li><a href="https://dorchard.blog"><img src="images/wordpress-thumb.png" alt="" />Blog</a></li>
+        <li><a href="https://www.kent.ac.uk/computing/people/3074/orchard-dominic"><img src="images/kent-thumb.png" alt="" />University of Kent</a></li>
+        <li><a href="https://www.cst.cam.ac.uk/people/dao29"><img src="images/camb-icon.png" alt="" />University of Cambridge</a></li>
+        <li><a href="https://scholar.google.com/citations?user=vEsF_IwAAAAJ&hl=en&oi=ao"><img src="images/google-scholar-thumb.png" alt="" />Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0002-7058-7842"><img src="images/orcid-thumb.png" alt="" />ORCID</a></li>
+      </ul>
+    </div>
   </div>
 </div>
 

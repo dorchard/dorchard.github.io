@@ -50,32 +50,126 @@ strong {
   color: #458
 }
 
-.people td {
-  padding-right: 50px;
+/* ---------- Front page ---------- */
+
+/* Desktop: intro and the rest of the page on the left, sidebar on the right.
+   Phones: intro, then photo + contact details, then everything else. */
+#outer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "intro side"
+    "rest  side";
+  column-gap: 40px;
 }
 
-#links-out img {
-  width: 1.1em;
-  margin-top: -2px;
-  margin-left: 5px;
-  margin-right: 5px;
+#intro     { grid-area: intro; }
+#rest      { grid-area: rest; }
+#rightpane { grid-area: side; padding-top: 20px; }
+
+#intro h1 { margin-bottom: 0.5em; }
+
+#portrait .face {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 4px;
 }
+
+#portrait .logos img {
+  display: block;
+  margin-top: 1.2em;
+  height: auto;
+}
+#portrait .logos .kent { width: 115px; }
+#portrait .logos .cam  { width: 180px; }
 
 #links-out {
-  font-size: larger;
+  margin-top: 1.5em;
 }
 
-#outer {
-  display: flex;
+#links-out .contact {
+  margin-bottom: 1.2em;
 }
 
-
-#rightpane {
-  flex-shrink: 2;
+#links-out .contact p {
+  margin: 0 0 0.6em 0;
 }
 
-#leftpane {
-  margin-right:20px;
+ul.find-me {
+  list-style: none;
+  padding: 0;
+  margin: 0.2em 0 0 0;
+}
+
+ul.find-me li {
+  margin: 0.15em 0;
+}
+
+ul.find-me img {
+  width: 1.1em;
+  margin: -2px 6px 0 0;
+}
+
+.people {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  column-gap: 30px;
+  margin-top: 1em;
+}
+
+@media (max-width: 767px) {
+  #outer {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    grid-template-areas:
+      "intro"
+      "side"
+      "rest";
+  }
+
+  #intro h1 {
+    font-size: 30px;
+    margin-top: 10px;
+  }
+
+  #rightpane {
+    padding: 1em 0;
+    margin: 1em 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+  }
+
+  /* Photo on the left, institution logos beside it */
+  #portrait {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  #portrait .face { width: 120px; }
+  #portrait .logos .kent { width: 90px; margin-top: 0; }
+  #portrait .logos .cam  { width: 150px; }
+
+  /* Social links as a wrapping row of chips */
+  ul.find-me {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  ul.find-me li { margin: 0; }
+  ul.find-me a {
+    display: inline-block;
+    padding: 3px 10px;
+    background: #f4f4f4;
+    border-radius: 14px;
+    font-size: 0.9em;
+  }
+
+  /* Recent publications: drop the list-group inset on small screens */
+  #rest .list-group-item {
+    padding-left: 0;
+    padding-right: 0;
+  }
 }
 
 /* Blog Styles */
