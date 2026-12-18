@@ -92,17 +92,15 @@ sitemap:
     <ul class="blog-list-home">
       {% for post in sorted_posts limit:3 %}
       <li class="blog-item-home">
-        <a href="{{ post.url }}"><strong>{{ post.title }}</strong></a>
-        <span class="post-date-home"> - {{ post.date | date: "%B %d, %Y" }}</span>
+        <span class="post-date-home">{{ post.date | date: "%b %-d, %Y" }}</span>
+        <a class="post-title-home" href="{{ post.url }}">{{ post.title }}</a>
+        {% if post.excerpt %}
+        <span class="post-excerpt-home">{{ post.excerpt | strip_html | truncatewords: 25 }}</span>
+        {% endif %}
         {% if post.categories %}
         <span class="post-categories-home">
-          {% for category in post.categories %}
-          <span class="category-tag-home">{{ category }}</span>
-          {% endfor %}
+          {% for category in post.categories %}<span class="category-tag-home">{{ category }}</span>{% endfor %}
         </span>
-        {% endif %}
-        {% if post.excerpt %}
-        <br /><span class="post-excerpt-home">{{ post.excerpt | strip_html | truncatewords: 25 }}</span>
         {% endif %}
       </li>
       {% endfor %}
