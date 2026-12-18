@@ -1,0 +1,9 @@
+@misc{antensteiner2026purepyfunctionalsubsetpython,
+      title={PurePy: A Functional Subset of Python for Scientific Computing},
+      author={Tobias Antensteiner and Cristina David and Weilin He and Nikolaus Huber and Dominic Orchard and Jacob Pake and Roly Perera},
+      year={2026},
+      eprint={2612.11764},
+      archivePrefix={arXiv},
+      primaryClass={cs.PL},
+      url={https://arxiv.org/abs/2612.11764},
+}
