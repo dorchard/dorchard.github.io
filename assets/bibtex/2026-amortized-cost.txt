@@ -1,9 +1,0 @@
-@misc{binder2026categoricalmodelsamortizedcost,
-      title={Categorical Models of Amortized Cost: An Adjoint Relationship between Cost and Potential},
-      author={David Binder and David Corfield and Dominic Orchard and Vineet Rajani},
-      year={2026},
-      eprint={2608.09635},
-      archivePrefix={arXiv},
-      primaryClass={cs.PL},
-      url={https://arxiv.org/abs/2608.09635},
-}

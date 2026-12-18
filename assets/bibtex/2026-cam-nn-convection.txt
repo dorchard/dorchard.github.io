@@ -1,9 +1,0 @@
-@misc{levine2026improvedprecipitationvariabilitycommunity,
-      title={Improved Precipitation Variability in the Community Atmosphere Model through Implementation of a Neural-Network Deep Convection Scheme},
-      author={Xavier J. Levine and Griffin Mooers and Judith Berner and Jack W. Atkinson and Marat F. Khairoutdinov and Janni Yuval and Dominic Orchard and Paul A. O'Gorman},
-      year={2026},
-      eprint={2610.20405},
-      archivePrefix={arXiv},
-      primaryClass={physics.ao-ph},
-      url={https://arxiv.org/abs/2610.20405},
-}

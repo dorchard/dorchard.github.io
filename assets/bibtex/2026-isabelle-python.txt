@@ -1,9 +1,0 @@
-@misc{huber2026pythoncodegenerationisabellehol,
-      title={Python Code Generation for Isabelle/HOL},
-      author={Nikolaus Huber and Roly Perera and Dominic Orchard},
-      year={2026},
-      eprint={2611.22613},
-      archivePrefix={arXiv},
-      primaryClass={cs.PL},
-      url={https://arxiv.org/abs/2611.22613},
-}
