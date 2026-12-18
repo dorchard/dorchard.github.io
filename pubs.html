@@ -25,6 +25,8 @@ sitemap:
   {% assign article_size = group.items | size %}
 {% elsif group.name == 'workshop' %}
   {% assign eabstract_size = group.items | size %}	
+{% elsif group.name == 'preprint' %}
+  {% assign preprint_size = group.items | size %}
 {% elsif group.name == 'unpublished' %}
   {% assign unpublished_size = group.items | size %}	
 {% elsif group.name == 'bookreview' %}
@@ -38,6 +40,7 @@ sitemap:
 
 <h4>Categories</h4>
 <ul>
+	<li><a href="#preprints">Work in progress (preprints) <span class="badge">{{ preprint_size }}</span></a></li>
 	<li><a href="#papers">Papers <span class="badge">{{ article_size }}</span></a></li>
 	<li><a href="#eabstracts">Extended abstracts <span class="badge">{{ eabstract_size }}</span></a></li>
 	<li><a href="#unpublished">Unpublished manuscripts <span class="badge">{{ unpublished_size }}</span></a></li>
@@ -104,6 +107,29 @@ sitemap:
 {% endfor %}
  
     
+{% for group in collection %}
+    {% if group.name == 'preprint' %}
+
+    <a name='preprints' class='titlep'><h4>Work in progress (preprints) <span class="badge">{{ group.items | size }}</span></h4></a>
+
+    <ul class="list-group">
+      {% assign pubs = group.items | sort: "date" | reverse %}
+      {% for publication in pubs %}
+        <li class="list-group-item">
+          {{ publication.authors | join: ', ' }}.
+          <strong>{{ publication.title }}</strong>.
+          <a href="https://arxiv.org/abs/{{ publication.resource.arxiv }}">arXiv:{{ publication.resource.arxiv }}</a>, {{ publication.date | date: "%B %Y" }}.
+          {% if publication.note %}<i>{{ publication.note }}.</i>{% endif %}
+          [<a href="{{ publication.resource.pdf-url }}">PDF</a>]
+          {% if publication.resource.bibtex %}
+            [<a href="assets/bibtex/{{ publication.resource.bibtex }}.txt">Bibtex</a>]
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+{% endfor %}
+
 {% for group in collection %}
     {% if group.name == 'article' %}
 

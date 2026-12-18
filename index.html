@@ -109,6 +109,24 @@ sitemap:
     <p>No blog posts yet. Check back soon!</p>
     {% endif %}
 
+    <h3>Work in Progress</h3>
+    <a href="/pubs.html#preprints">Preprints on the publications page →</a>
+    {% assign preprints = site.pubs | where: "type", "preprint" | sort: "date" | reverse %}
+    <ul class="list-group">
+      {% for publication in preprints limit:5 %}
+      <li class="list-group-item">
+        <b>{{ publication.title }}</b><br />
+        {{ publication.authors | join: ', ' }}<br />
+        <a href="https://arxiv.org/abs/{{ publication.resource.arxiv }}">arXiv:{{ publication.resource.arxiv }}</a>, {{ publication.date | date: "%b %Y" }}
+        {% if publication.note %} - <i>{{ publication.note }}</i>{% endif %}
+        [<a href="{{ publication.resource.pdf-url }}">PDF</a>]
+        {% if publication.resource.bibtex %}
+        <small>(<a href="assets/bibtex/{{ publication.resource.bibtex }}.txt" class="bibtex">BibTeX</a>)</small>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+
     <h3>Recent Publications</h3>
     <a href="/pubs.html">See all publications →</a>
 
