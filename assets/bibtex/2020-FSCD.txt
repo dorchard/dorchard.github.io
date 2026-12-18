@@ -11,7 +11,7 @@
   editor =	{Zena M. Ariola},
   publisher =	{Schloss Dagstuhl--Leibniz-Zentrum f{\"u}r Informatik},
   address =	{Dagstuhl, Germany},
-  URL =		{https://drops.dagstuhl.de/opus/volltexte/2020/12337},
+  URL =		{https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FSCD.2020.15},
   URN =		{urn:nbn:de:0030-drops-123376},
   doi =		{10.4230/LIPIcs.FSCD.2020.15},
   annote =	{Keywords: data-flow analysis, effect systems, graded monads, correctness}
